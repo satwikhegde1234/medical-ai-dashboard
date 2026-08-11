@@ -1,0 +1,14 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+server/uploads/*
+!server/uploads/.gitkeep
+client/dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
